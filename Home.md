@@ -1,95 +1,21 @@
-Welcome to the wiki!
+# Quotes And Jokes Restful API
 
-# What is Quotes-and-Jokes Restful API
 This RESTful API lets you fetch jokes and quotes for use in all sorts of applications.
 It is written in [Python](https://www.python.org/), and uses [Flask](https://flask.palletsprojects.com/en/1.1.x/) as a web framework.
 
-# Usage
+## API Endpoints
 
-## Quotes
+**API URL:**
 
-- **Get JSON of all Quotes**
+```
+https://jokes-and-quotes-api.herokuapp.com/
+```
 
-  ```
-  https://jokes-and-quotes-api.herokuapp.com/quotes
-  ```
+## API Calls
 
-- **Get JSON of a random Quote**
+### [Quotes](Wiki/Quotes)
 
-  ```
-  https://jokes-and-quotes-api.herokuapp.com/quotes/random
-  ```
-
-- **Get JSON of n random Quotes**
-
-  ```
-  https://jokes-and-quotes-api.herokuapp.com/quotes/random/<n>
-  ```
-
-  eg: `https://jokes-and-quotes-api.herokuapp.com/quotes/random/10`
-  This will return 10 random quotes.
-
-- **Get JSON of a random Quote by Author**
-
-  ```
-  https://jokes-and-quotes-api.herokuapp.com/quotes/author/<author>
-  ```
-
-  eg: `https://jokes-and-quotes-api.herokuapp.com/quotes/author/Albert` This will return all quotes from the author name starting with 'Albert'.
-
-## Jokes
-
-- **Get JSON of all Jokes**
-
-  ```
-  https://jokes-and-quotes-api.herokuapp.com/jokes
-  ```
-
-- **Get JSON of a random Joke**
-
-  ```
-  https://jokes-and-quotes-api.herokuapp.com/jokes/random
-  ```
-
-- **Get JSON of n random Jokes**
-
-  ```
-  https://jokes-and-quotes-api.herokuapp.com/jokes/random/<n>
-  ```
-
-  eg: `https://jokes-and-quotes-api.herokuapp.com/jokes/random/10`
-  This will return 10 random jokes.
-
-- **Get JSON of all Jokes by Type**
-
-  ```
-  https://jokes-and-quotes-api.herokuapp.com/jokes/<type>
-  ```
-
-  eg: `https://jokes-and-quotes-api.herokuapp.com/jokes/programming` This will return all jokes with the Type 'programming'.
-
-  The following types are available:
-
-  - `general`
-  - `programming`
-  - `knock-knock`
-
-* **Get JSON of a random Joke by Type**
-
-  ```
-  https://jokes-and-quotes-api.herokuapp.com/jokes/<type>/random
-  ```
-
-  eg: `https://jokes-and-quotes-api.herokuapp.com/jokes/programming/random` This will return a random joke with the Type 'programming'.
-
-* **Get JSON of n random Jokes by Type**
-
-  ```
-  https://jokes-and-quotes-api.herokuapp.com/jokes/<type>/random/<n>
-  ```
-
-  eg: `https://jokes-and-quotes-api.herokuapp.com/jokes/programming/random/10`
-  This will return 10 random jokes with the Type 'programming'.
+### [Jokes](wiki/Jokes)
 
 ## Contribute to the API
 
