@@ -13,7 +13,7 @@ https://jokes-and-quotes-api.herokuapp.com/
 
 ## API Calls
 
-### [Quotes](Wiki/Quotes)
+### [Quotes](wiki/Quotes)
 
 ### [Jokes](wiki/Jokes)
 
