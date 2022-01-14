@@ -1,5 +1,7 @@
-## References
+## Contribute to the API
 
-- Jokes have been taken from [15Dkatz's jokes.json](https://github.com/15Dkatz/official_joke_api/blob/master/jokes/index.json).
+- Fork the repository on [GitHub](https://github.com/Drish-xD/rest-api)
+- Add your own joke or quote to the database. `./API/Data/jokes.json` or `./API/Data/quotes.json`
+- Make a pull request.
 
-- Quotes have been taken from [nasrulhazim's gist](https://gist.github.com/nasrulhazim/54b659e43b1035215cd0ba1d4577ee80).
+> Also, feel free to report any issues or suggestions.
